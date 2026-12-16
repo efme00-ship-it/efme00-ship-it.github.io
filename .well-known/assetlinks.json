@@ -3,6 +3,9 @@
   "target": {
     "namespace": "android_app",
     "package_name": "io.github.efme00_ship_it.twa",
-    "sha256_cert_fingerprints": ["1E:08:A9:03:AE:F9:C3:A7:21:51:0B:64:EC:76:4D:01:D3:D0:94:EB:95:41:61:B6:25:44:EA:8F:18:7B:59:53"]
+    "sha256_cert_fingerprints": [
+      "1E:08:A9:03:AE:F9:C3:A7:21:51:0B:64:EC:76:4D:01:D3:D0:94:EB:95:41:61:B6:25:44:EA:8F:18:7B:59:53",
+      "86:FB:00:5C:85:71:5C:B6:48:23:FD:DA:AC:85:4D:9E:65:6D:87:E1:94:44:B6:68:2A:9B:06:B2:9E:2A:34:58"
+    ]
   }
 }]
